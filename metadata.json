@@ -1,0 +1,8 @@
+{
+  "name": "Kashta-Kala",
+  "description": "A digital design catalog, wood material estimator, and price calculator for local carpenters and furniture artisans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
